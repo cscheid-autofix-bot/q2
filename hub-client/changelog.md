@@ -23,6 +23,10 @@ WASM rebuild is needed for a changelog-only edit.
 
 -->
 
+### 2026-12-09
+
+- [`5bbd5f73e`](https://github.com/quarto-dev/q2/commits/5bbd5f73e): Editor split panes can now be resized with the keyboard, and fullscreen preview moves focus into the preview and restores it to the header on exit
+
 ### 2026-12-07
 
 - [`dafa41cc2`](https://github.com/quarto-dev/q2/commits/dafa41cc2): Auto-save notifications now disappear on schedule even while other interface updates continue
