@@ -25,6 +25,7 @@ WASM rebuild is needed for a changelog-only edit.
 
 ### 2026-12-09
 
+- [`3134105d6`](https://github.com/quarto-dev/q2/commits/3134105d6): The editor now restores cursor, selection, scroll, and folding when switching files or branches or leaving fullscreen, and shares project session state across embedded components
 - [`5bbd5f73e`](https://github.com/quarto-dev/q2/commits/5bbd5f73e): Editor split panes can now be resized with the keyboard, and fullscreen preview moves focus into the preview and restores it to the header on exit
 
 ### 2026-12-07
